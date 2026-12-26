@@ -1,0 +1,5 @@
+__pycache__/
+runtime/
+dist/
+作業中_終わると消えます/
+*.zip

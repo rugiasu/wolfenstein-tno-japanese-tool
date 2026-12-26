@@ -1,0 +1,1698 @@
+{
+"out": {
+"chunk0.index": {
+"ww": [
+[
+"6eb39807883c4abef90809dd5bd01ebdeef89a57d16552eb7132916612d42766",
+2641223
+]
+],
+"a": [
+[
+"b3043980dec89e212b4a8eb2a4b67f40df2d176bdf0f386db9b1f2daa2e9ff09",
+2641223
+]
+],
+"b": [
+[
+"fbac026d1f40c9f8f913ae402f0324f54da4f5e39358ac905edb3e3d882f0b6c",
+2641223
+]
+]
+},
+"chunk0.resources": {
+"ww": [
+[
+"ab47f84f1e41bd89460290bfab9fe0235a3e833607c3b54baf708603d26f9f09",
+151143644
+]
+],
+"a": [
+[
+"69ee95257e969c1453b1537379259fe0a7a476637a00706397d73dad6c23331f",
+151217868
+]
+],
+"b": [
+[
+"5888b6f3e054f9955c1c8f0701bd96615fe047ff01a9f0735079aa22df673cf4",
+151217852
+]
+]
+},
+"chunk1.index": {
+"ww": [
+[
+"8403fe9c387bcf18f60f0e9ad69dd7664fb7e3c753156856191c5c70c259759b",
+751275
+]
+],
+"jp": [
+[
+"ebf2d14e91c8b6ee741da4497524272cc0c7e04c6e27fc2e5c7b43a26402da33",
+751275
+]
+]
+},
+"chunk1.resources": {
+"ww": [
+[
+"1e53e135d7e441d0fd3e460052772a2a215afdd3ff43537432dc80a387ed1090",
+72937791
+]
+],
+"jp": [
+[
+"a2fd605d06c37fd54b651fcb3486e84a915efcf758e30acbb38629fa6a63a405",
+72959263
+]
+]
+},
+"chunk2.index": {
+"ww": [
+[
+"f904e457899d36b333d27c7cc3cdae0499f214082d6df8711eb4a6e9d4c9d4ea",
+5077296
+]
+],
+"jp": [
+[
+"2900aee29d0661e2893e12d3e64fc79060075cf0ad2b02b95cbdf6281884e148",
+5077296
+]
+]
+},
+"chunk2.resources": {
+"ww": [
+[
+"6ddfd79cc28ee61b5a88933017df0614f0aeed84ba7e2b7f8a8b7011f389b037",
+368313812
+]
+],
+"jp": [
+[
+"c938dfeab2b523a220c495587bbedb2130709e6a4079ae264fce9fdda1ca7fc7",
+368396036
+]
+]
+},
+"chunk3.index": {
+"ww": [
+[
+"bfa0e3d7b376fe598f77f6594a2fb579bd33a517ee722854724eb8a4dec2f09a",
+3175899
+]
+],
+"jp": [
+[
+"758353bcf233a1afc51b34a147fbdb57adb7fe3f412ddb1619f51411bbcf3b26",
+3175899
+]
+]
+},
+"chunk3.resources": {
+"ww": [
+[
+"f5daf817ba642774d085723a2efbafe1178ae7691062158849b8e504fba8a2be",
+120805323
+]
+],
+"jp": [
+[
+"269c4f35da3ca82a81162951c431f19f39d3d9008775ee2004704f4f1bb37dea",
+120810843
+]
+]
+},
+"chunk4.index": {
+"ww": [
+[
+"15511d773082c45499152e83ae9e5882b784626bcc24f8693b9ba7b08880a0bb",
+3439075
+]
+],
+"jp": [
+[
+"f73721edffc03f4da4be0d559d9005fa15e78250839f71442232977934f30fb7",
+3439075
+]
+]
+},
+"chunk4.resources": {
+"ww": [
+[
+"7fd922ea2932f4778285934e93c5a5bc306e2f66dc253c479271c37f078e7cf3",
+159496933
+]
+],
+"jp": [
+[
+"fb4391ef3787f223f1871c49d445f033a0953934e1046e5406a0da266c140c45",
+159503621
+]
+]
+},
+"chunk5.index": {
+"ww": [
+[
+"2370b55c0b0079ef34283c9f47d098050f12839ec05116f3849ae0755463a551",
+4512674
+]
+],
+"jp": [
+[
+"f8259005e80045b887eae2fa6e8010c557e9f5d310e165ae703210894c8421f2",
+4512674
+]
+]
+},
+"chunk5.resources": {
+"ww": [
+[
+"18e98e9c20c51d609d2d44243319d03affb85b4b4ea713f06fc799a346ecd5ed",
+232915383
+]
+],
+"jp": [
+[
+"24733e7668b9057b32578d3c2c018d30ad0cd932613b57bff51048a15080f534",
+232930791
+]
+]
+},
+"chunk6.index": {
+"ww": [
+[
+"3a2cce0bc0e0d465e150e36f012280f82f238598f4f3ae6d1adecc19e0468a03",
+3646764
+]
+],
+"jp": [
+[
+"b0a832cd035976cdd2f4860a0e34dd78f48394425d2dd5bee083b7505369fd96",
+3646764
+]
+]
+},
+"chunk6.resources": {
+"ww": [
+[
+"f3365bfec5ffea774728b641d4e21f66ccec743241203303f8c2aecf352bd3b9",
+278407651
+]
+],
+"jp": [
+[
+"eb3f0196de07156ec6767fb2682a158e896eab5f508a6a111d5c720abddbd243",
+278489795
+]
+]
+},
+"chunk7.index": {
+"ww": [
+[
+"1064b752bedd84b362e216496af06e872f172d74199f82145d2d2d6f0693d009",
+3502084
+]
+],
+"jp": [
+[
+"5fc4e5b3495f58e0659aef1ad427c1177adf98c235d8e660e0bbc215af90b439",
+3502084
+]
+]
+},
+"chunk7.resources": {
+"ww": [
+[
+"76386e70892cd4238675bccf6d5445a5cb0f8bb0d2e69d1d588a9b35abe109e8",
+204413224
+]
+],
+"jp": [
+[
+"05afb1f37cd6394e08c8c2f7d46166f9db3f725331c836d0919db84e08f3509e",
+204429032
+]
+]
+},
+"chunk8.index": {
+"ww": [
+[
+"03df79ddbe3e36e1ef7d80c2fb70e705aaf9727a6d8107901411bc71de2f80a3",
+3377285
+]
+],
+"jp": [
+[
+"623e6f44fe3f50060b882606e645ed43a95e5548d7732785eaf4100f623fa5b7",
+3377285
+]
+]
+},
+"chunk8.resources": {
+"ww": [
+[
+"d1d38029ff42ad733caf5af403e28465e69988aac8d805852f7a690e34aeade2",
+160704313
+]
+],
+"jp": [
+[
+"37c9d8111bfe5a15f76b99e95897a097bfb07f01854dfaa0dffa471eec7ba4b3",
+160721545
+]
+]
+},
+"chunk9.index": {
+"ww": [
+[
+"24007eece56fa23e0638fb065c1522ce697f016e14e46f6d7f51afc19e9e8d66",
+2869205
+]
+],
+"jp": [
+[
+"143438abd40f5c911aabae5de6e683dbd050f2b494c7249561bd8e0f820821e8",
+2869205
+]
+]
+},
+"chunk9.resources": {
+"ww": [
+[
+"6887cbc1cebbdd99305c71473fafe2d4145bd2f9e88c44122269e67bb0509cf6",
+203610999
+]
+],
+"jp": [
+[
+"1dc5b7c813be12d6bd572c02259ee729850553921dbe1a17681e48b42b0b9737",
+203645319
+]
+]
+},
+"chunk10.index": {
+"ww": [
+[
+"696fe1eee4d517a00a9901cd8e2ce157766103eda6d96649d0cba90be697964b",
+2689464
+]
+],
+"jp": [
+[
+"44389d548c51ddaa952d8bebf9542587c092766bf8b68ac4fa3786c49bb76f18",
+2689464
+]
+]
+},
+"chunk10.resources": {
+"ww": [
+[
+"149c9504ba7774ed310cd398fa5fe149aaea77ffb93d4c729045d6146d0956c2",
+171929018
+]
+],
+"jp": [
+[
+"911de9bc8d4f7a3968a402c8829ac2f33b4cd3369dae699ae9e43523948444d5",
+171950298
+]
+]
+},
+"chunk11.index": {
+"ww": [
+[
+"1e3824f780d7e77b544ef5bb871eeace803fee9e8e65d02d2de1f560d1c42ba9",
+3124083
+]
+],
+"jp": [
+[
+"61d07088a19f19b172104f75313841cae52b299539c394fbb3046684020dd549",
+3124083
+]
+]
+},
+"chunk11.resources": {
+"ww": [
+[
+"c3cfa91fadca3112c2bf48efc8a79f5129081711faf5ebe180a9001a53d93bb8",
+140010225
+]
+],
+"jp": [
+[
+"2f2eb5d435d5fe4627047fc0d15a1f29a9be32c273cb64bd9131a370ee1c6bed",
+140015649
+]
+]
+},
+"chunk12.index": {
+"ww": [
+[
+"5a49562ed6fb23869011862659d84eb16b06c9cf09247ca3a05edbb973eadb44",
+3632899
+]
+],
+"jp": [
+[
+"367f0da2b5d540f3448837d163399296043bbe27957ded96e78d2c75768c3cd5",
+3632899
+]
+]
+},
+"chunk12.resources": {
+"ww": [
+[
+"d2dd4e3c732e12864c7ebe0a4d370f78935c3482eb040da416e6ce172498e8b1",
+466092508
+]
+],
+"jp": [
+[
+"7adbe9d54b3d10e21739752cba81517b9ca72518eb47c54242eca9b207448e01",
+466119676
+]
+]
+},
+"chunk13.index": {
+"ww": [
+[
+"d47d238bab62db6a06de4a04f72a8e62241c4164fa90604fd11d89bfd55183e9",
+2608096
+]
+],
+"jp": [
+[
+"188a745baa3ca2166daec5da3b7d1e7e2914d471b6cddf71a7e1527a4c9c021c",
+2608096
+]
+]
+},
+"chunk13.resources": {
+"ww": [
+[
+"d6befeb3d4f9bdbce91f656e01c95a05489a53f7abbfd27d3110f006dd34b376",
+207988458
+]
+],
+"jp": [
+[
+"761eb176c0e5693c55b921ae09e31d810d8c9eab5e7468205b24f2f1a0deef8e",
+208015258
+]
+]
+},
+"english.streamed": {
+"ww": [
+[
+"efe6afc6bbb759cb097f37715bcdcea2f61684e0a5d681d01ab4996417299780",
+415137488
+]
+],
+"jp": [
+[
+"5b684b35951da75c826d46330001afe3421c0a4190803037af92f93db370a87a",
+788766252
+]
+]
+},
+"bink/ingame/c01/cs_c01_condornine_score_hg.bik": {
+"ww": [
+[
+"44ea8e8d05a6a8b2a1432e9b8a33e948cd959aa57522a9c851aad87b7b451a84",
+10352476
+]
+],
+"jp": [
+[
+"6848e26c2d895960f4bc80d99444fec6c49cdca70a2f40017b1ad0f8bb5fc5e6",
+10331492
+]
+]
+},
+"bink/ingame/c01/cs_c01_crashedplane_radio_hg.bik": {
+"ww": [
+[
+"5a1314b3c593bcacb9104c67c3a663d7f5eb2dbf8b09f85e27411b92c0f8f1b9",
+46757020
+]
+],
+"jp": [
+[
+"4b97d48466a4097f7563fd3c2ec2f4452d8ebbed60a49b7cfd2cbd7255e74287",
+46773816
+]
+]
+},
+"bink/ingame/c01/cs_c01_thechoice_fergus_hg.bik": {
+"ww": [
+[
+"7db155b8e4bd491373bd3810c30e47b5d1d798641c86b8e47461db596a338548",
+54914840
+]
+],
+"jp": [
+[
+"634c70d03affeb9b3e182fcfd52272896d0169d29abcc9d536232a35bf586063",
+54905356
+]
+]
+},
+"bink/ingame/c01/cs_c01_thechoice_wyatt_hg.bik": {
+"ww": [
+[
+"20d55ce9aad388c7ff8d202f85a7459b627c1a814881a283ee23a0785e628140",
+55037408
+]
+],
+"jp": [
+[
+"618e941899c5763be9129030c97de4235318346558e6cf2291f4e0d79c7019b4",
+54988064
+]
+]
+},
+"bink/ingame/c01/cs_c01_theplan_hg.bik": {
+"ww": [
+[
+"82688f959e277c0e11abafe869cda7781674e154b208ca11035ba91c15de4c13",
+25392060
+]
+],
+"jp": [
+[
+"dd7a2ae0e6a631c401f5e38486ff6eee5bbb865c1fdedc2d457c527104a1de98",
+25373216
+]
+]
+},
+"bink/ingame/c02/cs_c02_bath_bigman_hg.bik": {
+"ww": [
+[
+"09652b588b32e8b403c6f7d30a607778fb4eaf3bbb8e127dc22ecb61d5f04ce3",
+5937244
+]
+],
+"jp": [
+[
+"09652b588b32e8b403c6f7d30a607778fb4eaf3bbb8e127dc22ecb61d5f04ce3",
+5937244
+]
+]
+},
+"bink/ingame/c02/cs_c02_decapitate_hg.bik": {
+"ww": [
+[
+"38b595978aeabe64172f3bb829bf17855f10e4fea3b96a1f2b1b0d70b4c507f8",
+10005992
+]
+],
+"jp": [
+[
+"3de24e5a6c095aca4dd1d6f269cec1c01617105e5225d2fae4935a841e441291",
+9997624
+]
+]
+},
+"bink/ingame/c04/cs_c04_berlinhotel_balcony_hg.bik": {
+"ww": [
+[
+"c6d80304f52b76aac578da6a956afa1ece3eba888eeffc7aecfe78ee133f8e1e",
+38383924
+]
+],
+"jp": [
+[
+"4dee049210162e8a7cb4e0433b0358ec0de4586edb995b5258bd876068d3f14b",
+38374132
+]
+]
+},
+"bink/ingame/c05/cs_c05_inside_fergus_hg.bik": {
+"ww": [
+[
+"640c931b0e81930239ea9e567efdf9e2416d4950cffcff553052e87328b99ad0",
+100161984
+]
+],
+"jp": [
+[
+"459a723352d7fdecfeb129d1c27f7768134358fb1c3e58fac45e7d1b53ddad3e",
+99641960
+]
+]
+},
+"bink/ingame/c05/cs_c05_inside_wyatt_hg.bik": {
+"ww": [
+[
+"70de49c74688c9221fa5cdca68c1489a8c6e37cb11f797f7b7fbd01f00718822",
+94603988
+]
+],
+"jp": [
+[
+"0f41df4cb3d4c5a48cf9ecd4a14dc67d1f45d4f0ca6890dc74ee8f803acce9c8",
+94165368
+]
+]
+},
+"bink/ingame/c05/cs_c05_klausroom_thefolder_hg.bik": {
+"ww": [
+[
+"58d66e798bbbdf98ac5589f2a66e706651111050401cb7a8b12aa532abf5ecde",
+51382084
+]
+],
+"jp": [
+[
+"8e0606be7d68f79e7a9d3866bdd9edff58715746c48b2f40f618a4aa7452ddd5",
+50536520
+]
+]
+},
+"bink/ingame/c05/cs_c05_maxroom2_hidage_hg.bik": {
+"ww": [
+[
+"58dac6fb7ffe36b65808a71623a85ebf94b23e5367090e99ff85fdc285fd421d",
+19239888
+]
+],
+"jp": [
+[
+"64a605405e11d8df2eb8b22939779e211887d4ad926f641ba3cf8897dea0bc70",
+19026588
+]
+]
+},
+"bink/ingame/c07/cs_c07_concrete_sawing_hg.bik": {
+"ww": [
+[
+"ba1bf4349c2690f72439d57228cca80c420fb477c597b70d66b0bfaca3265d9f",
+58448156
+]
+],
+"jp": [
+[
+"c97649a22a7f82bedb86aebdf4913e1cd9dc62e3294955885647f0e0bf8559d6",
+58412888
+]
+]
+},
+"bink/ingame/c07/cs_c07_daatyichud_kiss_hg.bik": {
+"ww": [
+[
+"9c0409d7d0f406bb37c7ec82dc7fa153bfb431bedd3e08a4fb931ad81ac82882",
+62815128
+]
+],
+"jp": [
+[
+"5f573740f7abe0eb49df0c9bfd103ac418629bc1d34e03108736a982de364c60",
+62397784
+]
+]
+},
+"bink/ingame/c07/cs_c07_wrongchoice_fergus_hg.bik": {
+"ww": [
+[
+"a8939b72448b6f66a17157a21ad8744bc2dc046900670dcd76c18c1c947be657",
+75596520
+]
+],
+"jp": [
+[
+"9696b9ddb55bf1def3b7df9fa9beabddd2e6e3d5207fe734ec5890e50ff48475",
+74583764
+]
+]
+},
+"bink/ingame/c07/cs_c07_wrongchoice_wyatt_hg.bik": {
+"ww": [
+[
+"69fc4dd78e13e4d94107b1ae76b7548b0f80b0dad20fd1c97375c16d8a42c96a",
+75625456
+]
+],
+"jp": [
+[
+"fa77fffc612a5196a102fde1505dab522f482a2ddb503862f5ff9f3d20776744",
+74809500
+]
+]
+},
+"bink/ingame/c08/cs_c08_backtoset_battery_hg.bik": {
+"ww": [
+[
+"2c39d77d11a468a10ea201d1c2d2aa488a8dabea7fe56ce44dbe3e5d1ae9954a",
+39511020
+]
+],
+"jp": [
+[
+"72ad2c8515f6ae35518860ce8cb2411a5e2f028dcfcd8e20e942ec115a2eeb5c",
+39374196
+]
+]
+},
+"bink/ingame/c08/cs_c08_getinfo_hg.bik": {
+"ww": [
+[
+"0df8210cb0fba0c9e6da665dc45720d72e5790aecba26c9709fbfc3c1e513ca9",
+47402492
+]
+],
+"jp": [
+[
+"3b1b7f559bcc75dd39db5e1add0e23c3eaf13caddf4867bfbdb42696b5234178",
+47168968
+]
+]
+},
+"bink/ingame/c08/cs_c08_proposition_hg.bik": {
+"ww": [
+[
+"8a6369b49ca354f01232e3a33d7ee4d1d92eb8073dcf74060542b794ec6315ba",
+107808068
+]
+],
+"jp": [
+[
+"dc4dbdd8a629a818710f50566f65b01cf77c7b9981567d1c46368772b45ee675",
+107332768
+]
+]
+},
+"bink/ingame/c08/cs_c08_swapuniform_hg.bik": {
+"ww": [
+[
+"5ec34905da31c6224afbc9e7f620471d8ebfd15d3adc1e31931f96391d0b6724",
+56732880
+]
+],
+"jp": [
+[
+"c59b7e5ae0e3cd93a082e6f4f9504ebe6ca6cfc7737dcc108672215132ff1c28",
+56604848
+]
+]
+},
+"bink/ingame/c08/cs_c08_tattoo_hg.bik": {
+"ww": [
+[
+"1c8dd659a7c03f6ece0a2d97a2fa2735176d55249a832bb97246befd08f51677",
+14977664
+]
+],
+"jp": [
+[
+"c31f76416291160e76049fb56fa87725a80e428d213154a192e66822cb521ea5",
+14980148
+]
+]
+},
+"bink/ingame/c08/cs_c08_throwbattery_hg.bik": {
+"ww": [
+[
+"a3d0e7d023506c3b276e23c8b2efc4d2b25153eeb734fca69243838876550302",
+9457180
+]
+],
+"jp": [
+[
+"424f40351136671a03c7ee9cb0848b9760de7188e419cbae3ed825d539c51724",
+9456624
+]
+]
+},
+"bink/ingame/c09/cs_c09_movechair_hg.bik": {
+"ww": [
+[
+"1790165c4c4830c3f6bab873d9673ed4b9cbc251b0e13ee9b817a522802b7702",
+35403604
+]
+],
+"jp": [
+[
+"90317219e6def104f829afc8243688a387f7261e788dc08dcee5959f1a54f170",
+35121144
+]
+]
+},
+"bink/ingame/c09/cs_c09_secretguitar_wyatt_hg.bik": {
+"ww": [
+[
+"df94258f1d0680476482d849e538ab45e641c78796c0b52054ef6b03eac74bc3",
+139647260
+]
+],
+"jp": [
+[
+"4af95358ae66af86433ffd0f568d97cf29571f92b4e94064ecd4e2b5791825fc",
+138675496
+]
+]
+},
+"bink/ingame/c09/cs_c09_secretmilk_fergus_hg.bik": {
+"ww": [
+[
+"48f383edb39a1e66ba064a7a5fc6b21a5ca0fa93a236d35c391c0fe416568df1",
+198767932
+]
+],
+"jp": [
+[
+"278006cc86df9149a83361196b3414b78ba6146e76d8dd5516dc92b4247e6547",
+197529352
+]
+]
+},
+"bink/ingame/c09/cs_c09_welding_fergus_hg.bik": {
+"ww": [
+[
+"cb4669ab2268f3f88711e8cb5af32e407fc281005217376c243091c1e20aed6c",
+16692364
+]
+],
+"jp": [
+[
+"a5f5703250c40d32b8b0be76691f8c6fe8cb6ba01f1a4c8ac010bb8184189e94",
+16449720
+]
+]
+},
+"bink/ingame/c09/cs_c09_welding_wyatt_hg.bik": {
+"ww": [
+[
+"1bbb4792934ed2545fad70aea7ce60d2a882f78cfe3edf252b962cebceb1406a",
+11948616
+]
+],
+"jp": [
+[
+"1642fdeeb3aa0cf45d48cc0f4310cea5251087fc5d48eabf40a5b4a9cc0bc682",
+11872376
+]
+]
+},
+"bink/ingame/c11/cs_c11_prism_fergus_hg.bik": {
+"ww": [
+[
+"f1820d0721486352065f228249083c9be2ca35bc05ab08b862d735c7849cb28d",
+11326612
+]
+],
+"jp": [
+[
+"5030c82aa3830295fbebf30de4e4c50a9a514cacfa67450433e79ca48b18c5fa",
+11282932
+]
+]
+},
+"bink/ingame/c11/cs_c11_prism_wyatt_hg.bik": {
+"ww": [
+[
+"219024a591de847ec5e2deb72dbb392747420794751bb77337cb55d99fe07306",
+11328344
+]
+],
+"jp": [
+[
+"b515ea70af83272df98efc88ccb2242b8ef3d0b8d5f130f0e2c46c49d7cf0942",
+11281732
+]
+]
+},
+"bink/ingame/c13/cs_c13_gearup_hg.bik": {
+"ww": [
+[
+"8113cd689daf508674fbe281255406809ac24d0eca793a3264cd7d78b0276bfb",
+33978248
+]
+],
+"jp": [
+[
+"9445b2936c2cbeed4a50e5965c7024b35c6a9bc4efcc40d1e77dc3ade2cf3872",
+33901020
+]
+]
+},
+"bink/ingame/c13/cs_c13_gettingkeys_hg.bik": {
+"ww": [
+[
+"5c86f266e0db2797e9e00b5b82f4d26d5f419f401085e56dcd646671fdd02171",
+10238216
+]
+],
+"jp": [
+[
+"5bbcb85871c2ce823a43fffac2b13d643bc8929f2f2f1a9d4255b58b88f537ff",
+10227896
+]
+]
+},
+"bink/ingame/c15/cs_c15_aircontrol_jdies_hg.bik": {
+"ww": [
+[
+"06482125519fd051a583523e5c2f5ad09b9e3d84111aba69e8519e105203e797",
+68797632
+]
+],
+"jp": [
+[
+"11d77cd7c2325a44bcec2dc59ccb17af023b58b4e6cf48b62c01e4bfc877ef74",
+68668028
+]
+]
+},
+"bink/ingame/c15/cs_c15_aircontrol_tekladies_hg.bik": {
+"ww": [
+[
+"784e7b57b4fc9d0ef23a0abcbbafb3216cffc18e974afb9bb44244f07455b4db",
+71249828
+]
+],
+"jp": [
+[
+"fd809ca5e7d4cc79dc2a5b2729e2caca75177a74c5c03c04b3a1294b1805f121",
+71135020
+]
+]
+},
+"bink/ingame/c16/cs_c16_mecha_defeated_fergus_hg.bik": {
+"ww": [
+[
+"d23526fd179a29f1d7dfd29c0a4de7f4b62acffb58d0c497e27d85295a847b69",
+38196220
+]
+],
+"jp": [
+[
+"52da6b4746443e811898bb906ac45811e6bef5b872426bb3ad11e471a7a7ca4d",
+38117636
+]
+]
+},
+"bink/ingame/c16/cs_c16_mecha_defeated_wyatt_hg.bik": {
+"ww": [
+[
+"bea8dc9335eb4105999172d64ac03157a3aeda0534a39a83dc2ac07a7fd79850",
+38193544
+]
+],
+"jp": [
+[
+"458d0a4a4118ae5857bac583f5abea0ca298081d63a8a08d669c432942dc9eae",
+38114960
+]
+]
+},
+"bink/ingame/c16/cs_c16_mecha_ending_fergus_hg.bik": {
+"ww": [
+[
+"61b525c2b1a9be74ce491bdabb7324c524a950f53a23f078518c07edbfd74584",
+329870312
+]
+],
+"jp": [
+[
+"6a0dbfb0b67fa3aa737d42842c7c5a12409ccb7cbbcb4aea5371163460931775",
+329907156
+]
+]
+},
+"bink/ingame/c16/cs_c16_mecha_ending_wyatt_hg.bik": {
+"ww": [
+[
+"ff41d503e3fc833f674babd96e08091d42cb1b6349bd24834e5ef0c293a95a44",
+329870156
+]
+],
+"jp": [
+[
+"bb6123322797ae836db9e6feff0160c0791c9c092d8ddb4ba1f7f1f26434992a",
+329904688
+]
+]
+},
+"bink/ingame/c16/cs_c16_releasefriend_fergus_hg.bik": {
+"ww": [
+[
+"78a52d8184451384970153e04477b60d2335d1815838fe62a0669cad6cd87365",
+55644320
+]
+],
+"jp": [
+[
+"1fdbb9828959c60981ab206c7ca3f28eb700dd57db6c8d38a46585d90093ffeb",
+55541716
+]
+]
+},
+"bink/ingame/c16/cs_c16_releasefriend_wyatt_hg.bik": {
+"ww": [
+[
+"946f8d6a8e9ad42c4880c95ed2a2831b87e10b28539fc770299fe05d9760fc43",
+55620200
+]
+],
+"jp": [
+[
+"d29327054530e3e5676aebe015956191a46767da85d42d7fab7541b1389f77b6",
+55498920
+]
+]
+},
+"bink/loading/c01/cs_c01_inthewater_hg.bik": {
+"ww": [
+[
+"6b3f5c30f2abb31783df536948fd92bf9bcc79a3fb7c5e5ebe5b4c6811eda331",
+25468044
+]
+],
+"jp": [
+[
+"47a495498dd2be395ca57308f84d34d8b3c02635f1d2c412fe45d3fcb21f6299",
+25484616
+]
+]
+},
+"bink/loading/c01/cs_c01_introduction_intro_hg.bik": {
+"ww": [
+[
+"9feb738c68a432278b409038d134f30d1532e9c8632b51b43c152a1107d0b3ea",
+27132848
+]
+],
+"jp": [
+[
+"64f1796137318fa005abc2d31aab227316b153992410f470ce5f904f4ee7039c",
+27137072
+]
+]
+},
+"bink/loading/c01/cs_c01_peptalk_intro_hg.bik": {
+"ww": [
+[
+"edc6ec534b13a80ad5a75d686b30cd1e089a8e2a2cf247ed07eb0261666f0861",
+108552920
+]
+],
+"jp": [
+[
+"91454064a98fc524e9a0d52079563eec9353ee0318864ca370461f941dc114a6",
+108554528
+]
+]
+},
+"bink/loading/c01/cs_c01_transition_hg.bik": {
+"ww": [
+[
+"2f49f587fe2148a4a5f7f46b39fd49a0f3777f33571a438bed5c6e00c33fdc91",
+1379200
+]
+],
+"jp": [
+[
+"2f49f587fe2148a4a5f7f46b39fd49a0f3777f33571a438bed5c6e00c33fdc91",
+1379200
+]
+]
+},
+"bink/loading/c02/cs_c02_fourteenyears_adrift_hg.bik": {
+"ww": [
+[
+"ffc344a7852c2db7f1b01d20a3b405611f9feaf634371f068f86fd92d9f6544c",
+86071012
+]
+],
+"jp": [
+[
+"7315b5a4a4bae935a1ed06900fc9bd4f2072a1b4168b7a7ed45349e092e7a924",
+85967128
+]
+]
+},
+"bink/loading/c02/cs_c02_timelapse_hg.bik": {
+"ww": [
+[
+"fc32715d742577a26d69f268a704ed089528b3be7ab98371f73b12c8c3f27bc8",
+63858344
+]
+],
+"jp": [
+[
+"a8c9ec9526ede4d76926c514507e410e649b808e28da02e55e1d7f0f2dcf2c70",
+63781040
+]
+]
+},
+"bink/loading/c03/cs_c03_coffeemachine_hg.bik": {
+"ww": [
+[
+"87efc90dd6e381b6c3ddc0c9be87bbeaf40b1f9867224f4f46e725274a2025e1",
+37969760
+]
+],
+"jp": [
+[
+"bfa22509e48c4d92aaad53fff7955325ddf01c92c561ac1947e840712a56adf2",
+37962368
+]
+]
+},
+"bink/loading/c03/cs_c03_grandparents_hg.bik": {
+"ww": [
+[
+"6cefb5e55195448756458d5269ccb72c82fb563eac57ef38f0d5ea42121812ef",
+220685348
+]
+],
+"jp": [
+[
+"b89cc88bddf0bec95c0e2f671e84ef9331146a239bc9dec7ab40580848625264",
+219866916
+]
+]
+},
+"bink/loading/c03/cs_c03_safepassage_journey_hg.bik": {
+"ww": [
+[
+"5a2d3d58790c9aa75541ac35ffea8d117c66f68b6bc81fce18c5e01a81e75a81",
+118527940
+]
+],
+"jp": [
+[
+"2c6ac36231a2745557d94d8806dee9907fe19bf8bef8aaaf81ee276164582265",
+117490432
+]
+]
+},
+"bink/loading/c04/cs_c04_leavingforprison_hg.bik": {
+"ww": [
+[
+"1306fcdd63c4112fa64480f31cecde1844a751801639455b00c476c66dec0db5",
+50662504
+]
+],
+"jp": [
+[
+"a00e19fae7fe735b5d6374d5a5be82e9ecefa518cbcb28946a2392c068cac06a",
+50668628
+]
+]
+},
+"bink/loading/c04/cs_c04_pastime_sexscene_hg.bik": {
+"ww": [
+[
+"d1da1cdd863f10242191b125430ad2f279478cac2b360452b2553daca24aa2bf",
+45052800
+]
+],
+"jp": [
+[
+"0072655ec858ac6ad0d22ab2d5e858517bd0152f7f75008d0f01dea88893da34",
+44976772
+]
+]
+},
+"bink/loading/c04/cs_c04_thedoor_fergus_hg.bik": {
+"ww": [
+[
+"78bf3005e25c76555cb72c53d342f77c19554f63317189f52cdf1060691cbddb",
+53284960
+]
+],
+"jp": [
+[
+"14f96ea83c0d1fad95cacd988b0216a266f55edaff07e6b3dbe85d13d65f2108",
+53110040
+]
+]
+},
+"bink/loading/c04/cs_c04_thedoor_wyatt_hg.bik": {
+"ww": [
+[
+"36435690688675eef224d77246377bc1dafbeaadc682f89e8d726881f1ef1e95",
+42103932
+]
+],
+"jp": [
+[
+"b5bed11a0c5848387cc16cd73c371b9f88a0a97b70e5f5c4473d80b5c88e7942",
+42012024
+]
+]
+},
+"bink/loading/c05/cs_c05_policecar_fergus_hg.bik": {
+"ww": [
+[
+"fea5a8b212d23b7fad69ea05ae70be5389a289ce4a45bbb5d6578467d8e87f57",
+105577288
+]
+],
+"jp": [
+[
+"63178634870a959ea52830a0b20a8009dcba900a3ad26cd6201f59a4e92b2019",
+105504440
+]
+]
+},
+"bink/loading/c05/cs_c05_policecar_wyatt_hg.bik": {
+"ww": [
+[
+"99232693a938b2373416fff7aac1ab8e0b06afe86f0c3af6a30f3fe561bd2deb",
+105670980
+]
+],
+"jp": [
+[
+"0a9c07ac7566f336b1520ad89450fe79206c491d550249264653e4d433538ae6",
+105640812
+]
+]
+},
+"bink/loading/c06/cs_c06_bobbysac_fergus_hg.bik": {
+"ww": [
+[
+"947a5784070d8f17d92187e38db556dca53c9d317d9890c448b4af435e8ff5f8",
+81047796
+]
+],
+"jp": [
+[
+"ae4f53b8853b1e4a04ee00923d197687ca7b051c95ed058b1e4116bbbd2e750c",
+80528868
+]
+]
+},
+"bink/loading/c06/cs_c06_bobbysac_wyatt_hg.bik": {
+"ww": [
+[
+"aefb0203417025f1fe1c7f18a5fbe7343b0c42eae23d7d83bde0dfae3a3e11ab",
+81227144
+]
+],
+"jp": [
+[
+"a067c97ba65bc8599081c14aa5444d5377703443d37645cf59950c0dea991376",
+80541344
+]
+]
+},
+"bink/loading/c06/cs_c06_findparchments_hg.bik": {
+"ww": [
+[
+"fe46d97e926644da09417aa3629df05afe3a8c0123ab89e1d8fce400b89e3aab",
+46873016
+]
+],
+"jp": [
+[
+"7f339379ce82635c92eb8b337d845020de7d35df0c8d78146b9fd3920c4f7c57",
+46815932
+]
+]
+},
+"bink/loading/c07/cs_c07_helicopter_fergus_hg.bik": {
+"ww": [
+[
+"4064df50ceb484c723d16df59d7f387a3f99cc119c9dc9b354a69bdcf1dbb294",
+108890500
+]
+],
+"jp": [
+[
+"e1aae1afe5de7bd0e72461a4f6c7c02e06d66bfd25639395c9feefc54077f1f9",
+108804448
+]
+]
+},
+"bink/loading/c07/cs_c07_helicopter_wyatt_hg.bik": {
+"ww": [
+[
+"21eff657be5083d09dea19066a57d5585ff90b946a4f7ec2befcb73dc595b687",
+108928476
+]
+],
+"jp": [
+[
+"fe57d5377268bb7095318f19bd10c65ad7f0518884ebf82898f25c8acb54d320",
+108838652
+]
+]
+},
+"bink/loading/c08/cs_c08_electrocuted_hg.bik": {
+"ww": [
+[
+"d16d8884222793393b6c4d60c0b8fcde0ea5cd8a3fd2e890fe79be8dccb5aae9",
+40339112
+]
+],
+"jp": [
+[
+"9e717ee5e3dbd41bfd628a58b891b900b9b6a3bb482c9eb342de2a4b806cfe4e",
+40285200
+]
+]
+},
+"bink/loading/c08/cs_c08_undercover_fergus_hg.bik": {
+"ww": [
+[
+"bb4d9eba746ca141139345777004f01805f77ea1fa23c7757b49db7d61b91b77",
+108004168
+]
+],
+"jp": [
+[
+"e9febe9a984be1aca98f12b782036612850b553f32c822cdcdb0b2fd3d3223d9",
+107544272
+]
+]
+},
+"bink/loading/c08/cs_c08_undercover_wyatt_hg.bik": {
+"ww": [
+[
+"9557b9d6bbc1bdbcfb303a8ac3a78ed84df0386c7d804b132e05d07551e54093",
+104241140
+]
+],
+"jp": [
+[
+"650278052eeab46c9c5aca61a36d12b9a7c524f5e31ac0821d0937c2e221da9a",
+103800400
+]
+]
+},
+"bink/loading/c09/cs_c09_escapingcamp_fergus_hg.bik": {
+"ww": [
+[
+"f5d605c31cc538259f2cafd11d2324c4447715042626251a8248f3874781c9f7",
+121940748
+]
+],
+"jp": [
+[
+"78aad9eb794260ab742372eb1240e1e38ea4641297203dfe50d08c545e25d3f0",
+121444844
+]
+]
+},
+"bink/loading/c09/cs_c09_escapingcamp_wyatt_hg.bik": {
+"ww": [
+[
+"7543340fceb1b647f0f28c343a77cdce1b776f3d4088560150b0b33c7db5feb7",
+122006236
+]
+],
+"jp": [
+[
+"1e0c56debbb9890ff57badb7b214d2c8f03a5eb47c74bf222e742f7b14cd5a0c",
+121496892
+]
+]
+},
+"bink/loading/c10/cs_c10_thingamajig_hg.bik": {
+"ww": [
+[
+"e875b6dd75ad9fa98959e87d7220607875f53bdc8a36b6be1510255631ec5894",
+69245424
+]
+],
+"jp": [
+[
+"efd18c0654a0cbdb9477c862041b0e39c1ea4fa953af903996644fb465fb064d",
+69060824
+]
+]
+},
+"bink/loading/c11/cs_c11_hiddencargo_fergus_hg.bik": {
+"ww": [
+[
+"0874f4ac2855d27111077310ca3c50751a1ea4d0ef482463cb4c91e63587a5ca",
+69339824
+]
+],
+"jp": [
+[
+"258765c5ffdc7e3170fd3f9a8821a5acb4128f700286da12eedc02b5e4218813",
+69043564
+]
+]
+},
+"bink/loading/c11/cs_c11_hiddencargo_wyatt_hg.bik": {
+"ww": [
+[
+"8c2f231d2b227fe3a6efb34929fa454d91221be5046cfca791bb488d380cedbb",
+69641116
+]
+],
+"jp": [
+[
+"da49df1d24a72ae4c4e56787666989c36410a7a9b34bab8ba20847700def2b77",
+69406828
+]
+]
+},
+"bink/loading/c11/cs_c11_theabyss_fergus_hg.bik": {
+"ww": [
+[
+"169e688d3a470411cf383cd7723d1158686266994eb6b09b652f3032d6a70491",
+71185636
+]
+],
+"jp": [
+[
+"94fb04a43ada79ca20a2d2ab0e3b6b36ecdaf3142926748481efa87af788ea7c",
+71183184
+]
+]
+},
+"bink/loading/c11/cs_c11_theabyss_wyatt_hg.bik": {
+"ww": [
+[
+"28ea046ea9159d5752b6f400a429daf794dec734c4ef70ccbfe912f5c7398546",
+79430980
+]
+],
+"jp": [
+[
+"cbc36390e05cca470997a7a561057f83aad7214c179e0575d8d3c07fe058566e",
+79448940
+]
+]
+},
+"bink/loading/c12/cs_c12_spindlytorque_fergus_hg.bik": {
+"ww": [
+[
+"93d10a9f9679c91a34a505dbb658cb4ba331f3c7cc5ddc71394400688bbf57ca",
+55153876
+]
+],
+"jp": [
+[
+"bd0d34c4e0cc50348d791fdbff8d3f2129b60336d8c0aa578473d6ea44dae4e8",
+55083336
+]
+]
+},
+"bink/loading/c12/cs_c12_spindlytorque_wyatt_hg.bik": {
+"ww": [
+[
+"6e1651f6b9fc03dab33f20909974c0fed51e0e089baf923efc6d989e1cc1701b",
+55129380
+]
+],
+"jp": [
+[
+"57f818ef6f6331c3d0beb20e3a023e2f43497aa54d555637ef8f698758f1d4af",
+55099264
+]
+]
+},
+"bink/loading/c12/cs_c12_traincrash_fergus_hg.bik": {
+"ww": [
+[
+"0b232a3ac8c86dcf4eccca1d5fddd6b5773fc7d25a55cb2b9ea0d40938b4f836",
+36875036
+]
+],
+"jp": [
+[
+"961b6231a1812f5d7950d5eddb2da67e8960b9fbc47a1893ed3da85aef81dbed",
+36871560
+]
+]
+},
+"bink/loading/c12/cs_c12_traincrash_wyatt_hg.bik": {
+"ww": [
+[
+"c8866dac1e97b0c531f8cb2215042e0d31dca193f3ff335d642fe9c12eabdbba",
+36860632
+]
+],
+"jp": [
+[
+"b7c858dd9cec435774cfcaa6f88edfeceb46aeba5cdd95b0f08420acf7d06155",
+36860168
+]
+]
+},
+"bink/loading/c13/cs_c13_campmemory_hg.bik": {
+"ww": [
+[
+"653dc91cc3beb48eb5dc93fc5b28c91880284885c3234edb4d46c3387e91a3ca",
+65836500
+]
+],
+"jp": [
+[
+"46b7ed76d67e7db3c310de0caa33f02657ddda04703d521eadf5e92c11fdcf57",
+65699496
+]
+]
+},
+"bink/loading/c13/cs_c13_lunarshuttle_launch_hg.bik": {
+"ww": [
+[
+"aee680c40da77852d2747927f14ea7bb2071f4520487ada9327431937ca9764a",
+34786256
+]
+],
+"jp": [
+[
+"6c38227820ca173e27542b1f67ad701a36cc0aff5229e76ff4115c02caa3b503",
+34760644
+]
+]
+},
+"bink/loading/c14/cs_c14_crashlanding_impact_hg.bik": {
+"ww": [
+[
+"4ad242baada38ed44c3ee458e4d910ed4dcf47421f482ce670ed23b9322fce44",
+59919444
+]
+],
+"jp": [
+[
+"0fd5d8935856640cc53e97313edc33a38991c6d04dbd6ccf3d68c8f52f4b83af",
+59784568
+]
+]
+},
+"bink/loading/c15/cs_c15_thegetaway_fergus_hg.bik": {
+"ww": [
+[
+"cee17c686c791d88cd840d82be16fea2930aadb1a075eb1197a8d26ed209a462",
+130037364
+]
+],
+"jp": [
+[
+"8df3a909343da8eba88ea54a2d12587485a28a9946f5e04fd10a8eac20165f4c",
+129584728
+]
+]
+},
+"bink/loading/c15/cs_c15_thegetaway_wyatt_hg.bik": {
+"ww": [
+[
+"cf5a4d0d68c13457e0ae4d6e9067cdb3af78feafc02f04df4433bab14a5b49d4",
+129879104
+]
+],
+"jp": [
+[
+"4c2fe5b4f8819fce6f1022c7fc15954f655088865da113124a95d3f7b7e55168",
+129445180
+]
+]
+},
+"bink/loading/c16/cs_c16_cannon_spindlytorque_hg.bik": {
+"ww": [
+[
+"938c6997519aed51d5746a497ba43f43879438e003261c69ae10e8911b19ddfb",
+27849120
+]
+],
+"jp": [
+[
+"f4e8f41bfde864d15671db60a5c43d151efd02a8bc955b43a2e7695b12cb1dd1",
+27849232
+]
+]
+},
+"bink/loading/c16/cs_c16_escape_fergus_hg.bik": {
+"ww": [
+[
+"835db2012078a6fe4ee0f60c40291a900b69d526a2f72b4edb27aaa4f9c5a761",
+151010432
+]
+],
+"jp": [
+[
+"6a689e83d949cc2725f6ebf8dca44bae52d94e9345482692402ab04bef8be281",
+150454516
+]
+]
+},
+"bink/loading/c16/cs_c16_escape_wyatt_hg.bik": {
+"ww": [
+[
+"04e37e3a8698a19dcc5f19ac07e6d2630a8a0c5a59b9f41cc2970612f3d99a49",
+151028484
+]
+],
+"jp": [
+[
+"9e8a4e014c915aea6055c09197f451f3115dbd9a4ede67f27c76915a18a6c614",
+150498776
+]
+]
+},
+"bink/loading/c16/cs_c16_homecoming_fergus_hg.bik": {
+"ww": [
+[
+"b0faa9cc36171e919bf7660bf03f99715b8951c9f8283e87b82131e4b8008dc1",
+178335756
+]
+],
+"jp": [
+[
+"17e966cf8511749d67cb292fd832d9ab781b913d89d81187842eeaedeb97dfeb",
+177844460
+]
+]
+},
+"bink/loading/c16/cs_c16_homecoming_wyatt_hg.bik": {
+"ww": [
+[
+"ba58bcc9bd8f3ce7e7ed20ad8d59c903873d262bbc7f823f51d4e12d68506726",
+178280544
+]
+],
+"jp": [
+[
+"2642ab863876debf1260199773487525d49c3a23d7c73734c7190dcad4391bb0",
+177767552
+]
+]
+}
+},
+"jp": {
+"chunk0.index": "51d34ef1ad111b811d227878b91bf1595ee4f5d3193b61e4b9523f492ac28626",
+"chunk0.resources": "78edfa5e53978adf3350ab119de8effbe2e2521463d27a4361e54d0bf622b2ed",
+"chunk1.index": "afe399e0d63bc3988425bc2c8dd271d31f9cf19ca3753cfdda2bd9ce25cb4e2f",
+"chunk1.resources": "cf817c073b2c6c4528ac3bc72a342b4f510424b1bee4a388a9fb19b89db8708c",
+"chunk2.index": "ed752903b88c19d96418cbf33996e6581026139486ebd6d3a0d0aadb7779d1c6",
+"chunk2.resources": "b8dd74c94b48a49909b35388ab67cc2ea147ae76bd15842ace505746238e0ab4",
+"chunk3.index": "013001ebb8ccc9af41b4ab7015ff3b6a46dc6d403db577ca4bb692b0d306ce71",
+"chunk3.resources": "105ad0051861a12af873c4f72aeafa16b6991a3cd84986124b81f1a01c765703",
+"chunk4.index": "588705d68357a011c295ebba03ee35ddaf775a80256e1ed73b3a925c6fc9b2ee",
+"chunk4.resources": "08029b346f20b982e064c29452482148f8c80c9325acc2797038590ef63a026a",
+"chunk5.index": "9fc1d224e4832e84fd061495401f967eddadd45419e265354322bf5844d9ddff",
+"chunk5.resources": "eb80fc1bb25d40c293034b2505c26a3ddf590c7200528d6426971e705d61068c",
+"chunk6.index": "90678bbbc0a90de56e608b5849ef6f3786e44c087d75e3718012726738daea58",
+"chunk6.resources": "4638b9a9be6e09dd328e963acbc24fc427bc312a2a361e30b5b8945425892959",
+"chunk7.index": "cdcab455c563c91b4ff42ae06e2a1c9243e6796fd298654058b00ad7a574ec03",
+"chunk7.resources": "df40e7e1566ba23d1f1da73f399cbcccff861d4046c0a140c67be73b41c0dce4",
+"chunk8.index": "57e22b2f7e8100cd7e10b8096c1c46f0026efe189bf46a590f2ad06b8d8e30e0",
+"chunk8.resources": "92ce67da1848b98356438e3113da64889f23a68a9be2104d4203c13e428405e6",
+"chunk9.index": "a46c0dc311944e5604d8d68d8afc30812be1e76731367b2858bd941189c9f1e9",
+"chunk9.resources": "b02206455493e27054d8afd5d816b0d7cef764f92b3755a0deae01676f0a3c27",
+"chunk10.index": "013e54360bda7a62c85158cf4c2a44f105d29990c0ef228c888fe96e5f68e064",
+"chunk10.resources": "b381665a64c59d5becf584446d5a289a79138880e2eaae6e737ae2ebc6976831",
+"chunk11.index": "85c8c04e07927f73b6ad3d8ed7c4dbc4320fbfe81043d5eaa82591ffe613cbac",
+"chunk11.resources": "8ccbd25557714c05bf191315486679109f62630a35165b6203e5ec1c2314cbff",
+"chunk12.index": "23ca16608a4e7fd5d294aec236cb91243fdc6720ddd8a4d4c8edb2bb7c2676f3",
+"chunk12.resources": "4b05257c9a1d8a8f32503bff75997c7528f4c5b4b0a71d3eeb84098f28f14b07",
+"chunk13.index": "430d82dcda528c94837e8f331ffd0d681ed01c51430db6ca4ece4a9eb844fbe5",
+"chunk13.resources": "1a33d9496ab19be25a117353d556d503df396c1d4013f3411f32e1182fe1bdc5",
+"japanese.streamed": "cb65bd90095d38deaae409d5233393ed8d3c8a4ad87b4d41ac9b4040a79f0f2c",
+"bink/ingame/c01/cs_c01_condornine_score_jp.bik": "0cff9fa4e90f33ac5e0f4038a8b9fff2078377f87a3ad345606abd4e329e0580",
+"bink/ingame/c01/cs_c01_crashedplane_radio_jp.bik": "33f38d450bf82ee29d13ac44d38c83876b7ca9198cf1d101c63566a4ec7be2a9",
+"bink/ingame/c01/cs_c01_thechoice_fergus_jp.bik": "df21e05163bca4c50a7bc5f554e4aaa22ac192d09557982e3f93393b79ff8713",
+"bink/ingame/c01/cs_c01_thechoice_wyatt_jp.bik": "148ab53cb29f299b2722767e4db5f911d1629ca9e00993e764c0dd1bc49bc204",
+"bink/ingame/c01/cs_c01_theplan_jp.bik": "4b54fb22a5012f26d21bfd5f8935afab82e9439a41a25de0b2d6e3d1727b54b8",
+"bink/ingame/c02/cs_c02_bath_bigman_jp.bik": "579bb3d47433c5d602a74d4b6e7bf86df313d1dffddc08e879a52efe96c9710d",
+"bink/ingame/c02/cs_c02_decapitate_jp.bik": "3210582737b46c574744513b033c133aaf1e7d4924f2a8932adbfc11cddbed50",
+"bink/ingame/c04/cs_c04_berlinhotel_balcony_jp.bik": "5cec23cbfc5bccaab9bf7217415447200ffc2ad8bf4c022590331ff8f6bd32d2",
+"bink/ingame/c05/cs_c05_inside_fergus_jp.bik": "cf62466f4b630109f0d09a277ce4896aa1418c0e590db1324da63c871974cae7",
+"bink/ingame/c05/cs_c05_inside_wyatt_jp.bik": "90af2db5e8af76d74c5e9d26322d69304426264e831dd753661f10a48b4ebb2c",
+"bink/ingame/c05/cs_c05_klausroom_thefolder_jp.bik": "79cbebf642be48406a353bccc51a08a736ebbb5533608d7f0f32c48e569708fc",
+"bink/ingame/c05/cs_c05_maxroom2_hidage_jp.bik": "600a77b39d79a04867586f815d5b56b57ea5c874d5e80065243f35e71f3bafec",
+"bink/ingame/c07/cs_c07_concrete_sawing_jp.bik": "585719122741ba2a3be56bc0b969eb4626d37d1a927de8f7af5f2b67454e4a1f",
+"bink/ingame/c07/cs_c07_daatyichud_kiss_jp.bik": "d0d52a6b19293ea94c901a2853e52fa2f567728243f76743225d4c10e3b49cbb",
+"bink/ingame/c07/cs_c07_wrongchoice_fergus_jp.bik": "3424db3314edb58b40fc4c5921270d1bd8113d8a6259b5fc8aae68f8bac2a73d",
+"bink/ingame/c07/cs_c07_wrongchoice_wyatt_jp.bik": "97d6bd8207daffbf5ad16a192604a9ded2485cb68cf976ab1e2b34f19798d73e",
+"bink/ingame/c08/cs_c08_backtoset_battery_jp.bik": "fa6159a84038c93fba23ab54295f4d44e994d588f2090f8ca3ceee65a0eed6b4",
+"bink/ingame/c08/cs_c08_getinfo_jp.bik": "82c0f91889e6d001f4d03d49f5fe63b644c127fb015d1569bb989095e6147d50",
+"bink/ingame/c08/cs_c08_proposition_jp.bik": "2eb726f1fce27507abb568b9be03660af53adbe59aae98ebf8cc272e6635583c",
+"bink/ingame/c08/cs_c08_swapuniform_jp.bik": "f85b3015c50d01028e7409703483f6a7f9794f9861edd9415f72034977e98b0d",
+"bink/ingame/c08/cs_c08_tattoo_jp.bik": "33a88f9bade66096594caae4e98c39b8e07ab44d7f6c1d391bf476cbdc9d7873",
+"bink/ingame/c08/cs_c08_throwbattery_jp.bik": "fbb2bccb986300c77bf9227282a1641b3eecc453d1a5bec7417c058e59f21d3f",
+"bink/ingame/c09/cs_c09_movechair_jp.bik": "42afe15c4e860155de0b15ae4e9286da7e270241bb271ae770785bd36a31223a",
+"bink/ingame/c09/cs_c09_secretguitar_wyatt_jp.bik": "066ab71a258a8e7364e1e75b1a368c00c92cc4194988fae5ceca23b149640168",
+"bink/ingame/c09/cs_c09_secretmilk_fergus_jp.bik": "9de4e99a35fe6f8c77db555e67ac50406860a8dd068318aa80c5ed0fb2108c06",
+"bink/ingame/c09/cs_c09_welding_fergus_jp.bik": "221ea80cad4af7d6fc439ad4251575fbd7b25ada2540058a6df2170d119073a0",
+"bink/ingame/c09/cs_c09_welding_wyatt_jp.bik": "9f5a80d8ae4c1ef2dece8d94a008c003d1b7c1264acae7cc851a7ced6905d75e",
+"bink/ingame/c11/cs_c11_prism_fergus_jp.bik": "236b786fa23173188ddf5b20d6ed87f408c0d351bd78776298bc76d82e50058b",
+"bink/ingame/c11/cs_c11_prism_wyatt_jp.bik": "c0828af9ff1cae61c1256181354fa2d1d3f94399a122ccfee3a3ea1e5e75ebb2",
+"bink/ingame/c13/cs_c13_gearup_jp.bik": "b385ae8a1f3390836e1e3369a89c56b40349d40d264aa67ced1d319e12c03082",
+"bink/ingame/c13/cs_c13_gettingkeys_jp.bik": "b481449f54ba2f11610695d1ac2433a02774bb19b30deea6c6243b36a18867b5",
+"bink/ingame/c15/cs_c15_aircontrol_jdies_jp.bik": "80df6ffce9cad2db0c065ae8db73dbdc72a4b857ce981c85f9a5906b4cf9f180",
+"bink/ingame/c15/cs_c15_aircontrol_tekladies_jp.bik": "30e33f704857b9552fac55dccdaeb0a48840b14ed989f91f78dd9fc54c8de1dc",
+"bink/ingame/c16/cs_c16_mecha_defeated_fergus_jp.bik": "a0e048795da17da7a5171c792af68e4dc5c6f7725f0cf7f283df96287e06dff1",
+"bink/ingame/c16/cs_c16_mecha_defeated_wyatt_jp.bik": "c10ae685518090480d9fe25c0c9c67db99650181e76ffb1da156152c5812f90a",
+"bink/ingame/c16/cs_c16_mecha_ending_fergus_jp.bik": "9f82399d13bfc3c9994a3db5671a22bb9cf5984089a586483858c55c7f03405c",
+"bink/ingame/c16/cs_c16_mecha_ending_wyatt_jp.bik": "2ceaee644bd0de8da53cf0475056db0c35755b4817f32fcf239f23471095275f",
+"bink/ingame/c16/cs_c16_releasefriend_fergus_jp.bik": "c233bf3d4979a923063cf6064694b0639f438ec9185c1f6003be7ad4bd2ee469",
+"bink/ingame/c16/cs_c16_releasefriend_wyatt_jp.bik": "ee51d59b4c41432541f4f5fe775b041827f4924864cd05e7ea05aee75a5dcd07",
+"bink/loading/c01/cs_c01_inthewater_jp.bik": "0dd489400c8e0b08024ff2dfeff2c5cea0b3c4e90f6a4e8070f0de51a98edcc5",
+"bink/loading/c01/cs_c01_introduction_intro_jp.bik": "714ff7322ce2a7a242b5c3b6e4308ff581008e47cb64137d542f63163cef6f45",
+"bink/loading/c01/cs_c01_peptalk_intro_jp.bik": "d08682325a1808a33e74fb20ff8574309f0605597624a0733990b2d6ad7d93ff",
+"bink/loading/c01/cs_c01_transition_jp.bik": "17dd6dfb80e95e6cdf8188a40ffb4d5020feedcaa078de82deaa8e2da4bd8913",
+"bink/loading/c02/cs_c02_fourteenyears_adrift_jp.bik": "43b71e4b151118861b8e4af33316131eb2cf9b11a781667914a4a60a12185ded",
+"bink/loading/c02/cs_c02_timelapse_jp.bik": "074270e9dc881e0a84cc1e96de8c5e70060d5acd0ff859d87532d5f45ba560ad",
+"bink/loading/c03/cs_c03_coffeemachine_jp.bik": "a99646feacfa18ac223ca600fbfbb5d2ef85224399e489becdbd1d8149763b51",
+"bink/loading/c03/cs_c03_grandparents_jp.bik": "ff974810553ad87b26168ec917c4bdbd91e04f20896b84a950e09c2416abc483",
+"bink/loading/c03/cs_c03_safepassage_journey_jp.bik": "d4183a9740944d141f7cdcf08d21a4bef521eb8976cd27fd7bc5ee809fe31412",
+"bink/loading/c04/cs_c04_leavingforprison_jp.bik": "16d5ba275f168e039cc3397048fe70e62ae9e09c71e85c9b3524afbbb065dde3",
+"bink/loading/c04/cs_c04_pastime_sexscene_jp.bik": "bdd48364d13b9ab2226d868bcc3d7f4790be44e8dd0aba913efa8555191fca15",
+"bink/loading/c04/cs_c04_thedoor_fergus_jp.bik": "43c85ad9fa0a0b57e25467eb932ba3a515a788fae625ded0b8d33ed45ca86544",
+"bink/loading/c04/cs_c04_thedoor_wyatt_jp.bik": "a5c2eb19b3df6ddc39331b6a7eb676c26c1ecaadf0a6b5ffee89bcafec46d5fb",
+"bink/loading/c05/cs_c05_policecar_fergus_jp.bik": "ef54523c604ce13951d255bc996a6cabd0dd2c74ab34674c5efc63a16790b8e2",
+"bink/loading/c05/cs_c05_policecar_wyatt_jp.bik": "a5f5d5b075c81c794d2e99eda4d02a43e4960084753168a3c0068b137db1a3a2",
+"bink/loading/c06/cs_c06_bobbysac_fergus_jp.bik": "dc809eaad1526719529d9e02a2684c2895092f63d008b89395bd9acb683c1c7f",
+"bink/loading/c06/cs_c06_bobbysac_wyatt_jp.bik": "40e1539426811cbb14394cdd59dd3696960ab0e3ec2e5be3c962af2b3710bbd3",
+"bink/loading/c06/cs_c06_findparchments_jp.bik": "d061cb821ef3239fc773c023e2e42615d269429148a618010c6061dfa4b1053e",
+"bink/loading/c07/cs_c07_helicopter_fergus_jp.bik": "ea1c0370dcd73bbcd2a6fdc14e23290163e0df376278940c65514a1c89a3386e",
+"bink/loading/c07/cs_c07_helicopter_wyatt_jp.bik": "00a667e0cd374314fdd1ffd0237828b90d036a3e3d6ba59ae688708f71e48a66",
+"bink/loading/c08/cs_c08_electrocuted_jp.bik": "1f45682b07ad5a8bcf6a41df35a179c603f9e602c96c6fcbd84674fb70ad158c",
+"bink/loading/c08/cs_c08_undercover_fergus_jp.bik": "fc23a30174400f46610c05dec1d3ef5286792274fd05eda0563847eb1c41e1ee",
+"bink/loading/c08/cs_c08_undercover_wyatt_jp.bik": "694ad6ec7e1bbba5777284854a4b1ee8939ff6502355909177689cf8fda1b0ad",
+"bink/loading/c09/cs_c09_escapingcamp_fergus_jp.bik": "fb39f269fc41cf97ded75cac0a7237930d836b00d6e411f5832ddf16acb3f58d",
+"bink/loading/c09/cs_c09_escapingcamp_wyatt_jp.bik": "0ae884211b843a24896623ee52f93ad52cef10625b35e5e5c6bcc6c9010e99f6",
+"bink/loading/c10/cs_c10_thingamajig_jp.bik": "5101039bdabc92894c6b280593c6ccf1080a4011be93bc120d584e87f1eee410",
+"bink/loading/c11/cs_c11_hiddencargo_fergus_jp.bik": "6fe6adf5b3d7f9bff1a1417db1bf2c6b6287310041ab690db2c61335dd6080f3",
+"bink/loading/c11/cs_c11_hiddencargo_wyatt_jp.bik": "5669f828d74917247569a9ee46ab92149d7f32ea03d2d0b9d839dfb5b833fca6",
+"bink/loading/c11/cs_c11_theabyss_fergus_jp.bik": "9ab1a0ad14cce7859faa6e628aec0818bf72ec9e89bcbf23142c62fdd3ab4259",
+"bink/loading/c11/cs_c11_theabyss_wyatt_jp.bik": "076bb1f45f40987d763af6fe7f49e71cb966cfc457ea13cae06308b1ee7e1e03",
+"bink/loading/c12/cs_c12_spindlytorque_fergus_jp.bik": "cfd8d7b2046cf6446f2f880b447fe6d5cb856390f36ca89cbbb8ec66d89dc7d5",
+"bink/loading/c12/cs_c12_spindlytorque_wyatt_jp.bik": "c7b7c7dbde1cc70b93976978fe0427d6fc644aa1f07b4362198115ff6d356725",
+"bink/loading/c12/cs_c12_traincrash_fergus_jp.bik": "73ae7e0b0de3c59f766928cbe857187b424a6a05e8b8a40c5a1b4090707bd849",
+"bink/loading/c12/cs_c12_traincrash_wyatt_jp.bik": "4a54e932077948f51d29bcfda81347debabad1e6ba46a180d23b166cfaa678d8",
+"bink/loading/c13/cs_c13_campmemory_jp.bik": "445d031cda259f4b68ccba59efdef7485c43879ecb8eb50afd1e0d67733938eb",
+"bink/loading/c13/cs_c13_lunarshuttle_launch_jp.bik": "15e7d10ccacfa055e857816759a36c5f9821165b1e141fa6a8783e13379130f4",
+"bink/loading/c14/cs_c14_crashlanding_impact_jp.bik": "a96546943fb09f570f48fa9fc5f7bb708bc1f30388462e28e7dbba7bc66ddca2",
+"bink/loading/c15/cs_c15_thegetaway_fergus_jp.bik": "90c65b51cbc840937df0cce8126cdeb834c1594c045b1137180759f152da76f3",
+"bink/loading/c15/cs_c15_thegetaway_wyatt_jp.bik": "831f4630de6614a1bf27ce88313071c691672aa7e0a9cfb8f039015c04c431d2",
+"bink/loading/c16/cs_c16_cannon_spindlytorque_jp.bik": "68708087bda704fa8c53f5bb91db63183c919f3eebf2934699473292df03cfc1",
+"bink/loading/c16/cs_c16_escape_fergus_jp.bik": "c3722b6f3671b6ca66853230969a0d7188452fc584fb1f9810d4b56da539c70f",
+"bink/loading/c16/cs_c16_escape_wyatt_jp.bik": "7dcee025c97263048f7920e156461731a3c428e0d4a573ee734646d8ef52444a",
+"bink/loading/c16/cs_c16_homecoming_fergus_jp.bik": "44c2932c46c86c48c9e095ec44a41fbadc213d002a1eeabfc2020cd7df634c8a",
+"bink/loading/c16/cs_c16_homecoming_wyatt_jp.bik": "b93184bb3a2203ec25e946ba6c575d0189fd47e6ccf35acd0dcec993510d14bf"
+}
+}

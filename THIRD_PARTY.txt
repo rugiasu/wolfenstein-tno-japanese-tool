@@ -1,0 +1,36 @@
+﻿同梱している他者の部品とライセンス
+(どれも、このツールのMITライセンスの対象ではありません。python.org が配布する Windows版 Python 3.13 に含まれるものを、変更せずに使っています)
+
+Python 3.13 と標準ライブラリ : PSF License          runtime\PYTHON_LICENSE.txt
+OpenSSL (libcrypto-3.dll)     : Apache License 2.0   runtime\PYTHON_LICENSE.txt に全文
+libffi (libffi-8.dll)         : MIT 系               runtime\PYTHON_LICENSE.txt に全文
+bzip2 (_bz2.pyd)              : bzip2 License        runtime\PYTHON_LICENSE.txt に全文
+Tcl/Tk 8.6                    : Tcl/Tk License       runtime\PYTHON_LICENSE.txt と runtime\tcl\tk8.6\license.terms に全文
+Microsoft Visual C++ ランタイム (vcruntime140*.dll) : 条件は runtime\PYTHON_LICENSE.txt の
+                                "Additional Conditions for this Windows binary build"
+XZ Utils / liblzma (_lzma.pyd): パブリックドメイン相当 (0BSD を含む)
+zlib (zlib1.dll など)         : zlib License         下に全文
+
+---- zlib ----
+Copyright notice:
+
+ (C) 1995-2022 Jean-loup Gailly and Mark Adler
+
+  This software is provided 'as-is', without any express or implied
+  warranty.  In no event will the authors be held liable for any damages
+  arising from the use of this software.
+
+  Permission is granted to anyone to use this software for any purpose,
+  including commercial applications, and to alter it and redistribute it
+  freely, subject to the following restrictions:
+
+  1. The origin of this software must not be misrepresented; you must not
+     claim that you wrote the original software. If you use this software
+     in a product, an acknowledgment in the product documentation would be
+     appreciated but is not required.
+  2. Altered source versions must be plainly marked as such, and must not be
+     misrepresented as being the original software.
+  3. This notice may not be removed or altered from any source distribution.
+
+  Jean-loup Gailly        Mark Adler
+  jloup@gzip.org          madler@alumni.caltech.edu
